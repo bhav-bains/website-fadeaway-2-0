@@ -18,6 +18,10 @@
 /home/                /                                 301
 /sitemap.xml          /sitemap-index.xml                301
 
+# Holiday-Ready Store Sprint ended Nov 30 2026 (founder, Dec 12). 302 = temporary, so the URL can come back next season.
+# The page is parked in src/pages/_inactive/holiday-ready-store.astro.
+/holiday-ready-store/       /solutions/ecommerce/             302
+
 # TEMPORARY (Oct 27 2026): HeartStamp case study hidden until its testimonial arrives. 302 = temporary, so search
 # engines keep the page. Delete this rule when the case study is restored (see src/content/case-studies/heartstamp.md).
 /case-studies/heartstamp/   /case-studies/                    302

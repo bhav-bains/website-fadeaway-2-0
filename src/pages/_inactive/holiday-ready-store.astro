@@ -3,19 +3,19 @@
 // (word for word from copy/holiday-ready-store.md). No price anywhere. The campaign popup is NOT shown here.
 // Order: hero (+ trust line) → who it's for (answer capsule as the lead) → why start now → the deliverables →
 // how to get started (HowTo) → FAQ → closing CTA.
-import BaseLayout from '../layouts/BaseLayout.astro';
-import HeroPreview from '../components/blocks/hero/HeroPreview.astro';
-import Section from '../components/blocks/Section.astro';
-import ChecklistGrid from '../components/blocks/ChecklistGrid.astro';
-import Steps from '../components/blocks/Steps.astro';
-import Faq from '../components/blocks/Faq.astro';
-import CtaBlock from '../components/blocks/CtaBlock.astro';
-import CampaignEvents from '../components/blocks/CampaignEvents.astro';
-import CheckList from '../components/ui/CheckList.astro';
-import { breadcrumbSchema, faqSchema, howToSchema, serviceSchema } from '../lib/schema';
-import { getArticles, articleHref } from '../lib/articles';
-import { siteConfig } from '../data/site';
-import { routes } from '../data/routes';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HeroPreview from '../../components/blocks/hero/HeroPreview.astro';
+import Section from '../../components/blocks/Section.astro';
+import ChecklistGrid from '../../components/blocks/ChecklistGrid.astro';
+import Steps from '../../components/blocks/Steps.astro';
+import Faq from '../../components/blocks/Faq.astro';
+import CtaBlock from '../../components/blocks/CtaBlock.astro';
+import CampaignEvents from '../../components/blocks/CampaignEvents.astro';
+import CheckList from '../../components/ui/CheckList.astro';
+import { breadcrumbSchema, faqSchema, howToSchema, serviceSchema } from '../../lib/schema';
+import { getArticles, articleHref } from '../../lib/articles';
+import { siteConfig } from '../../data/site';
+import { routes } from '../../data/routes';
 import {
   seo,
   breadcrumb,
@@ -31,7 +31,7 @@ import {
   cta,
   serviceNames,
   checklistLine,
-} from '../data/pages/holiday-ready-store';
+} from '../../data/pages/holiday-ready-store';
 
 // The checklist article (published articles only; drafts show in `npm run dev`)
 const checklist = (await getArticles()).find((entry) => entry.id === checklistLine.articleId);

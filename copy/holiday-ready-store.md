@@ -1,4 +1,5 @@
 ---
+# RETIRED Dec 12 2026: campaign over. Page parked in src/pages/_inactive/; URL 302s to /solutions/ecommerce/.
 # Holiday-Ready Store Sprint landing page copy. Source: Claude Doc "Holiday-Ready Store Sprint: Offer",
 # tab "Landing page copy" (https://claude.ai/artifact/5K2eXe7yw4iKQ36xLh51fJ), approved by the founder Nov 4, 2026.
 # The copy is final. Build it as written. Do not rewrite copy; flag anything that reads wrong.
