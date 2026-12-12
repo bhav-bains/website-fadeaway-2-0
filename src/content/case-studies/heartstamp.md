@@ -10,7 +10,7 @@
 # Never round up. No before image: HeartStamp is growth work on their own build, not a redesign.
 # HIDDEN Oct 27 2026 (founder): pulled until a client testimonial arrives (expected within ~2 weeks). To restore:
 #   1. delete `hidden: true` below and add the testimonial;
-#   2. in src/content/portfolio.yaml, swap the HeartStamp `kind: list` line back for the case-study line kept in the comment above it;
+#   2. in src/content/portfolio.yaml, replace the HeartStamp `kind: featured` entry with the case-study line kept in the comment near the top of that file;
 #   3. delete the temporary 302 for /case-studies/heartstamp/ in public/_redirects.
 hidden: true
 title: "Building HeartStamp's organic growth engine from the ground up"

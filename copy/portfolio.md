@@ -35,7 +35,7 @@ faq:
   - q: "How does a project with Fadeaway start?"
     a: "Most projects start with a free audit or a short call. We look at what you have, what's holding it back, and what you need, then send a written scope with a fixed price before any work starts. Website builds, redesigns, migrations and ongoing growth work are all scoped this way."
   - q: "Can you rebuild a website we already have?"
-    a: "Yes. Many projects listed here, like CenturionPro and Crane Mountain Dental, replaced an older site that had stopped performing. We rebuild on a modern, modular setup with SEO and AEO built in, and we carry your content, links and search visibility over carefully so nothing important is lost along the way."
+    a: "Yes. Many projects listed here, like CenturionPro, replaced an older site that had stopped performing. We rebuild on a modern, modular setup with SEO and AEO built in, and we carry your content, links and search visibility over carefully so nothing important is lost along the way."
   - q: "What is Fadeaway Labs?"
     a: "Fadeaway Labs is where we build software: MVPs, automations, AI tools and web apps. Some are for clients, and some are our own products, like JabJab MMA and Anvido. If you have a product idea or a process you want automated, we can take it from idea to a working first version."
 ---
@@ -128,7 +128,7 @@ Home → Portfolio
 - Heading: More of Our Work
 - No line under the heading (founder, Oct 4).
 - Data: `kind: list`, grouped by `group`, each group in `rank` order. Group order, headings and anchors:
-  1. **E-commerce** `{#ecommerce}`. First line under the heading: Featured above: [CenturionPro → #featured]. Full story: [HeartStamp → /case-studies/heartstamp/]. (Oct 27: the HeartStamp part is hidden while its case study is hidden; HeartStamp shows in this E-commerce list meanwhile, linking to heartstamp.com with nofollow + noreferrer.)
+  1. **E-commerce** `{#ecommerce}`. First line under the heading: Featured above: [CenturionPro → #featured]. Full story: [HeartStamp → /case-studies/heartstamp/]. (Oct 27: the HeartStamp part is hidden while its case study is hidden; Dec 12: HeartStamp shows as a Featured project meanwhile, not in this list, linking to heartstamp.com with nofollow + noreferrer. Crane Mountain Dental is hidden from the whole site.)
   2. **Practices & Local Businesses** `{#practices}`
   3. **SaaS & Enterprise** `{#saas}`
   4. **Organizations** `{#organizations}`
