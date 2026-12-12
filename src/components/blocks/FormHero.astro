@@ -1,6 +1,7 @@
 ---
 // Hero for lead-capture pages (demo request, free audit): text left (pinned on lg), the form right in a
-// gradient-border panel; phones stack the form directly under the text. No CTA buttons: the form is the action.
+// gradient-border panel; phones stack text, then the form, then the slot (contact options), so the form is never
+// buried (founder, Dec 12). No CTA buttons: the form is the action.
 // Netlify Forms markup (hidden form-name + honeypot) is built in. Content comes from the page's data file.
 import clsx from 'clsx';
 import Breadcrumb, { type BreadcrumbItem } from './Breadcrumb.astro';
@@ -53,7 +54,9 @@ const half = new Set(halfWidth);
   </div>
 
   <div class="mx-auto grid w-full max-w-site gap-6 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:items-start lg:gap-12">
-    <div class="flex flex-col items-start lg:sticky lg:top-40">
+    {/* `contents` below lg lets the form sit between the text and the slot */}
+    <div class="contents lg:sticky lg:top-40 lg:flex lg:flex-col lg:items-start">
+     <div class="order-1 flex flex-col items-start">
       <Breadcrumb items={breadcrumb} class="mb-3" />
       {eyebrow && <Eyebrow tone="accent">{eyebrow}</Eyebrow>}
       {
@@ -75,10 +78,17 @@ const half = new Set(halfWidth);
         {h1}
       </h1>
       <p class="mt-4 max-w-xl text-pretty text-lead text-ink-soft md:mt-5">{sub}</p>
-      <slot />
+     </div>
+      {
+        Astro.slots.has('default') && (
+          <div class="order-3 w-full">
+            <slot />
+          </div>
+        )
+      }
     </div>
 
-    <div id="form" class="scroll-mt-28 rounded-card bg-gradient-to-br from-accent/50 via-line to-highlight/40 p-px">
+    <div id="form" class="order-2 scroll-mt-28 rounded-card bg-gradient-to-br from-accent/50 via-line to-highlight/40 p-px">
       <form
         name={form.name}
         method="POST"
