@@ -87,3 +87,17 @@ const fieldId = 'audit-cta-website';
     </form>
   </div>
 </div>
+
+<script is:inline>
+  // Audit call-out website box: capture the submit (the URL itself is not sent)
+  (() => {
+    if (window.__auditCtaTracked) return;
+    window.__auditCtaTracked = true;
+    document.addEventListener('submit', (event) => {
+      if (event.target && event.target.querySelector && event.target.querySelector('#audit-cta-website')) {
+        window.posthog?.capture('audit_website_submitted', { placement: 'audit_cta' });
+        window.posthog?.logger?.info('audit website form submitted', { placement: 'audit_cta', page_path: location.pathname });
+      }
+    });
+  })();
+</script>
