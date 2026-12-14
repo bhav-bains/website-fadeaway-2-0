@@ -123,3 +123,17 @@ const half = new Set(halfWidth);
     </div>
   </div>
 </section>
+
+<script is:inline>
+  // Lead form submitted: capture which form and page only (no field values, they are PII)
+  (() => {
+    if (window.__leadFormTracked) return;
+    window.__leadFormTracked = true;
+    document.addEventListener('submit', (event) => {
+      const form = event.target;
+      if (!form || !form.closest || !form.closest('#hero')) return;
+      window.posthog?.capture('lead_form_submitted', { form_name: form.getAttribute('name'), page_path: location.pathname });
+      window.posthog?.logger?.info('lead form submitted', { form_name: form.getAttribute('name'), page_path: location.pathname });
+    });
+  })();
+</script>

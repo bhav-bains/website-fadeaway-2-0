@@ -36,3 +36,17 @@ const fieldId = 'hero-audit-website';
     />
   <Button type="submit" variant="primary" size="base" className="mt-1 w-full shrink-0 sm:col-start-2 sm:row-start-2 sm:mt-0 sm:w-auto">{button}</Button>
 </form>
+
+<script is:inline>
+  // Free-audit website box: capture the submit (the URL itself is not sent)
+  (() => {
+    if (window.__heroAuditFormTracked) return;
+    window.__heroAuditFormTracked = true;
+    document.addEventListener('submit', (event) => {
+      if (event.target && event.target.querySelector && event.target.querySelector('#hero-audit-website')) {
+        window.posthog?.capture('audit_website_submitted', { placement: 'hero' });
+        window.posthog?.logger?.info('audit website form submitted', { placement: 'hero', page_path: location.pathname });
+      }
+    });
+  })();
+</script>

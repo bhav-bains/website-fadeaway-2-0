@@ -35,6 +35,7 @@ import { siteConfig } from '../../data/site';
       (function () {
         (window.dataLayer = window.dataLayer || []).push(arguments);
       })('event', 'holiday_cta_click', { placement: zone.getAttribute('data-campaign-cta'), destination, transport_type: 'beacon' });
+      window.posthog?.capture('holiday_cta_click', { placement: zone.getAttribute('data-campaign-cta'), destination });
     });
   })();
 </script>

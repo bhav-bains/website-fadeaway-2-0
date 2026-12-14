@@ -192,6 +192,7 @@ const toneStyles = {
     if (!target) return;
     const opener = target.closest<HTMLElement>('[data-dialog-open]');
     if (opener) {
+      (window as any).posthog?.capture('pricing_plan_details_opened', { dialog_id: opener.dataset.dialogOpen });
       (document.getElementById(opener.dataset.dialogOpen ?? '') as HTMLDialogElement | null)?.showModal();
       return;
     }

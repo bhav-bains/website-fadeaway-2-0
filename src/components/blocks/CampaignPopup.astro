@@ -105,6 +105,7 @@ const sprint = popup.sprint.href;
           }
           const track = (name, params) => {
             gtagQueue('event', name, Object.assign({ popup_page: page, transport_type: 'beacon' }, params));
+            window.posthog?.capture(name, Object.assign({ popup_page: page }, params));
           };
 
           const saved = read();
